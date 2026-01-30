@@ -1,0 +1,18 @@
+{
+  "name": "nodejs-crudapi-project",
+  "version": "1.0.0",
+  "description": "This is a vanilla nodejs CRUD API project",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon server.js"
+  },
+  "author": "His Masterpiece",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "dependencies": {
+    "dotenv": "^17.0.1"
+  }
+}
